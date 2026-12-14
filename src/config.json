@@ -1,0 +1,6 @@
+{
+  "label": "Scripts Runner",
+  "icon": "icon.png",
+  "launch": "launch.sh",
+  "description": "Run maintenance scripts"
+}
